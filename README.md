@@ -1,13 +1,30 @@
-# [Calculator](https://youtu.be/jQo6n-i6wpo)
-- Coding Tutorial: [https://youtu.be/jQo6n-i6wpo](https://youtu.be/jQo6n-i6wpo)
+# Simple Java Calculator
 
-In this tutorial, you will learn to create the iphone calculator with the built-in java awt/swing graphics library.
+A beginner-friendly Java console application that performs basic arithmetic operations such as addition, subtraction, multiplication, and division.  
+Ideal for learning Java fundamentals like methods, conditionals, and user input handling.
 
-Throughout the tutorial, you will learn how to create a gui (graphical user interface) for the calculator, style the buttons to resemble the iphone calculator, add numbers to a display, and evaluate different  mathematical expressions through button clicks.
+---
 
-[How to setup Java with Visual Studio Code](https://youtu.be/BB0gZFpukJU)
+## 📸 Preview
 
-![calculator-java-ss](https://github.com/user-attachments/assets/5a49d089-02cd-4363-8167-c5169401cac8)
+> Replace the image with your screenshot  
+(Upload your image to GitHub → copy its link → replace below)
 
-## Homework:
-You can continue working on this project if you like. You can implement the missing click handler for the squareroot button. In addition you can expand the number of buttons to include scientific calculations with sin, cos, tan, log, etc. You can also add a delete button to remove a digit at a time as opposed to clear all, and other functions such as absolute value, power, remainder, etc.
+![Calculator Preview]
+<img width="1915" height="1079" alt="Screenshot 2025-10-31 114208" src="https://github.com/user-attachments/assets/31b10553-b46a-4264-ad00-31ab0351c4ad" />
+
+---
+
+## ✅ Features
+
+- ➕ Addition  
+- ➖ Subtraction  
+- ✖️ Multiplication  
+- ➗ Division  
+- ✅ Console-based input  
+- ✅ Lightweight & easy to understand  
+
+---
+
+## 📂 Project Structure
+
